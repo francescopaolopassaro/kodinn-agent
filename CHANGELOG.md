@@ -1,5 +1,74 @@
 # Changelog
 
+## 0.9.8 — 2026-11-30
+
+### New
+- **Free Router**: a built-in provider (`free-router`) that spreads your requests over the free tiers of several services, with the keys
+  you register. It lives in **F8 › Providers** (the `/freerouter` command only opens that page).
+  - Per key: Pause / Resume, **Models…** (tick the models you want), Remove, and the reason of the last problem.
+  - **Check keys**, **Test with a chat**, a routing strategy and **Update provider list**.
+  - A two-step wizard with **Recommend for me**, a registration guide for each service and a check of the key you paste.
+  - The router falls back to another route on its own, respects the limits each service declares (`x-ratelimit-*` headers, per-minute and
+    per-day quotas, with a 10 % margin on daily limits), waits and retries when the network is down, and keeps pauses and usage in one
+    shared database so two windows never fight over the same key.
+  - Only free models are used. The catalog is public in the `catalog/` folder of this repository and the app refreshes it by itself,
+    verifying its SHA-256.
+  - It can be assigned to sub-agents from **/config › Agents** (up to 3 in parallel).
+- **`ops` tool — 200+ operations for DevOps work** (git, containers, clusters, cloud CLIs, databases, SSH with `host=`), described in a
+  text catalog. Nothing goes through a shell: arguments are passed one by one, values that look like options are refused, and every
+  operation is marked read / change / destructive so the permission gate treats it like `run_shell`.
+- **`cognition` tool — a memory in four layers** (working, episodic, semantic, procedural), stored as plain `.jsonl` files in
+  `<project>/.kodinn/cognition`. Relevant memories are recalled automatically for each message (capped at 3 % of the context window) and
+  an episode is saved at the end of a run. `KODINNCLI_COGNITION=0` turns it off.
+- **`/sandbox`**: isolated copies of the project (no `.git`, `node_modules`, `bin`, `obj`; at most 600 MB and 60,000 files) where agents
+  can work without touching your tree, with a message board between them. Sub-commands: `list`, `open`, `send`, `board`, `diff`, `apply`,
+  `close`. Nothing reaches your files until you run `apply`.
+- `ops`, `cognition` and `sandbox` are **deferred tools**: only a stub is in the prompt, the full schema loads on demand, so they cost
+  nothing until used (also with local models).
+
+### Changed
+- **Consecutive reads run in parallel**: up to 8 `read_file` / `glob` / `grep` calls at once; any other tool waits for them first.
+- **Sub-agents have no built-in cap** any more; only the provider's own `maxConcurrentAgents` applies (Free Router: 3). Background
+  processes: up to 16.
+- The **`context_window` line in the log** now says where the window size came from, and a warning appears when the fixed part of the
+  prompt takes more than 55 % of the window.
+
+### Fixed
+- **`.gitignore` was not applied on Windows** by the job file executor (CRLF and backslashes reached `git check-ignore`).
+- **Colleague files could fail to save on Windows** when another process held them: the move is now retried.
+- **The context-compaction safety stop never triggered**: the failure counter was reset after every compaction that shortened the text
+  even slightly. It now resets only when the context falls under the threshold.
+
+### Tests
+- 6,157 tests pass, none fail; 78 are skipped, each with a stated reason (Unix-only, native plugin build, a stale test config).
+  New suites cover the operation catalog, the cognitive memory, the sandbox and the Free Router provider.
+
+## 0.9.7 — 2026-11-27
+
+### New
+- **Uninstallers**: `uninstall.ps1` (Windows) and `uninstall.sh` (Linux, macOS). They remove the app folder, the `kodinn` and `KodinnCli`
+  links and the desktop entry — only what the installer put there. Your configuration and sessions are kept.
+
+### Fixed
+- **`npm i -g kodinncli` behind a company proxy**: Node uses its own certificate list, so a proxy that re-signs TLS made the first
+  download fail with *self-signed certificate in certificate chain*. The launcher now retries with the system downloader
+  (`curl.exe`/PowerShell on Windows, `curl`/`wget` elsewhere), which uses the operating system's trust store.
+- **A second download source**: if the site does not answer, the launcher tries the GitHub release of this repository. The SHA-256 is
+  still checked on every source, and a file that does not match is discarded.
+
+## 0.9.6 — 2026-11-24
+
+### New
+- **Retry on provider errors**: a transient error (network, timeout, 408, 429, 5xx) no longer ends the turn. The agent waits 1, 3 and
+  then 5 minutes between up to 10 attempts, with a live countdown, and only then falls back to the next provider in your `failover`
+  list. Authentication and policy errors (401, 403) are never retried.
+- **Delegation**: the system prompt now asks the agent to launch one sub-agent per piece when there are three or more independent jobs,
+  and always to finish a task that changed something with a written summary, never with a bare "done".
+
+### Fixed
+- **Compaction with endpoints that report no usage**: the context pressure is now estimated from the text length (characters / 3)
+  when the provider returns no token count, so such sessions are compacted instead of overflowing.
+
 ## 0.9.5 beta — 2026-11-18
 
 ### New
