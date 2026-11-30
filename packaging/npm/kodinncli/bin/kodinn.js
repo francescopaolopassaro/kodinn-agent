@@ -55,7 +55,9 @@ function downloadWithSystemTool(url, file) {
   const attempts = [];
   if (process.platform === "win32") {
     const winCurl = path.join(process.env.SystemRoot || "C:\\Windows", "System32", "curl.exe");
-    if (fs.existsSync(winCurl)) attempts.push([winCurl, ["-fL", "--retry", "2", "-o", file, url]]);
+    // --ssl-no-revoke: behind a re-signing proxy schannel cannot reach the revocation list (CRYPT_E_NO_REVOCATION_CHECK).
+    // Only the revocation lookup is skipped; the certificate chain is still checked and the SHA-256 is verified after.
+    if (fs.existsSync(winCurl)) attempts.push([winCurl, ["-fL", "--ssl-no-revoke", "--retry", "2", "-o", file, url]]);
     attempts.push(["powershell", ["-NoProfile", "-Command",
       `$ProgressPreference='SilentlyContinue'; Invoke-WebRequest -UseBasicParsing -Uri '${url}' -OutFile '${file.replace(/'/g, "''")}'`]]);
   } else {
