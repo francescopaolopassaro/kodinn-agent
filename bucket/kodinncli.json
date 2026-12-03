@@ -1,13 +1,13 @@
 {
-    "version": "0.9.8",
+    "version": "0.9.9",
     "description": "Kodinn Agent: a terminal AI coding agent (cloud and local models, plan/build modes, git, MCP).",
     "homepage": "https://github.com/francescopaolopassaro/kodinn-agent",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.8/KodinnCli-0.9.8-win-x64.zip",
-            "hash": "b7e3dea23dc47cd49280f1380b51effee18a7eafe641ddb35e7ed2b16ef2243a",
-            "extract_dir": "KodinnCli-0.9.8-win-x64"
+            "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.9/KodinnCli-0.9.9-win-x64.zip",
+            "hash": "527114b7d0c83e8345b46466813fabd6d9e1510e0b992fcac7554654ee4bb695",
+            "extract_dir": "KodinnCli-0.9.9-win-x64"
         }
     },
     "bin": [

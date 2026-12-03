@@ -1,43 +1,43 @@
 {
-  "version": "0.9.8",
-  "channel": "beta",
-  "published": "2026-11-30T09:04:20Z",
+  "version": "0.9.9",
+  "channel": "stable",
+  "published": "2026-12-03T13:57:15Z",
   "notes": "https://github.com/francescopaolopassaro/kodinn-agent/blob/main/CHANGELOG.md",
   "files": {
     "win-x64": {
-      "name": "KodinnCli-0.9.8-win-x64.zip",
-      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.8/KodinnCli-0.9.8-win-x64.zip",
-      "sha256": "b7e3dea23dc47cd49280f1380b51effee18a7eafe641ddb35e7ed2b16ef2243a",
-      "size": 119399276,
-      "folder": "KodinnCli-0.9.8-win-x64"
+      "name": "KodinnCli-0.9.9-win-x64.zip",
+      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.9/KodinnCli-0.9.9-win-x64.zip",
+      "sha256": "527114b7d0c83e8345b46466813fabd6d9e1510e0b992fcac7554654ee4bb695",
+      "size": 119529224,
+      "folder": "KodinnCli-0.9.9-win-x64"
     },
     "linux-x64": {
-      "name": "KodinnCli-0.9.8-linux-x64.tar.gz",
-      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.8/KodinnCli-0.9.8-linux-x64.tar.gz",
-      "sha256": "19e6d8cc0cb0a5e4e780dece3e9a8e39ea99e24fd2b8a4f2411f1770e4deab6e",
-      "size": 110702545,
-      "folder": "KodinnCli-0.9.8-linux-x64"
+      "name": "KodinnCli-0.9.9-linux-x64.tar.gz",
+      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.9/KodinnCli-0.9.9-linux-x64.tar.gz",
+      "sha256": "f16ba4ce7d09fea7e6ad20d11204006a5ad43c40390dbc720af39a7f5ba596be",
+      "size": 110832600,
+      "folder": "KodinnCli-0.9.9-linux-x64"
     },
     "linux-arm64": {
-      "name": "KodinnCli-0.9.8-linux-arm64.tar.gz",
-      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.8/KodinnCli-0.9.8-linux-arm64.tar.gz",
-      "sha256": "2c0fc9d884d8b2fb38fbf4c2c9a53008e7e9e19009694a7aac34a817e96b2b79",
-      "size": 108763055,
-      "folder": "KodinnCli-0.9.8-linux-arm64"
+      "name": "KodinnCli-0.9.9-linux-arm64.tar.gz",
+      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.9/KodinnCli-0.9.9-linux-arm64.tar.gz",
+      "sha256": "f7a67c07c94d4b74a4cef3f7508aad1a275e60a5ede6c84a8d40e723df67a9c3",
+      "size": 108887210,
+      "folder": "KodinnCli-0.9.9-linux-arm64"
     },
     "osx-arm64": {
-      "name": "KodinnCli-0.9.8-osx-arm64.tar.gz",
-      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.8/KodinnCli-0.9.8-osx-arm64.tar.gz",
-      "sha256": "a412484edee74f6d758faad00e69811f79562357ae595dc542425ff9051215c3",
-      "size": 107996555,
-      "folder": "KodinnCli-0.9.8-osx-arm64"
+      "name": "KodinnCli-0.9.9-osx-arm64.tar.gz",
+      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.9/KodinnCli-0.9.9-osx-arm64.tar.gz",
+      "sha256": "6a23516c8f5eda5f83b9d4f962277013119ac2fd0ea743cc0650f9a5fff2efe8",
+      "size": 108126757,
+      "folder": "KodinnCli-0.9.9-osx-arm64"
     },
     "osx-x64": {
-      "name": "KodinnCli-0.9.8-osx-x64.tar.gz",
-      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.8/KodinnCli-0.9.8-osx-x64.tar.gz",
-      "sha256": "18f5ebb9c63358cdc25c5821b6a75ad809da5d018ca638e3a3acfbb31d64d3e9",
-      "size": 109974863,
-      "folder": "KodinnCli-0.9.8-osx-x64"
+      "name": "KodinnCli-0.9.9-osx-x64.tar.gz",
+      "url": "https://www.digitalsolutions.it/downloads/kodinncli/0.9.9/KodinnCli-0.9.9-osx-x64.tar.gz",
+      "sha256": "8deaffb7f364e26b932a0eae5d055480380db003adb996a58fed11ddb1680dce",
+      "size": 110106226,
+      "folder": "KodinnCli-0.9.9-osx-x64"
     }
   }
 }
