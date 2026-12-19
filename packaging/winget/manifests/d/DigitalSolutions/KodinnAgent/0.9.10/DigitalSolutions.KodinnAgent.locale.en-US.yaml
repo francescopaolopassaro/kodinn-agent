@@ -1,0 +1,20 @@
+PackageIdentifier: DigitalSolutions.KodinnAgent
+PackageVersion: 0.9.10
+PackageLocale: en-US
+Publisher: "Passaro Francesco Paolo"
+PublisherUrl: https://www.digitalsolutions.it
+PackageName: Kodinn Agent
+PackageUrl: https://github.com/francescopaolopassaro/kodinn-agent
+License: MIT
+ShortDescription: "Kodinn Agent: a terminal AI coding agent (cloud and local models, plan/build modes, git, MCP)."
+ReleaseNotesUrl: https://github.com/francescopaolopassaro/kodinn-agent/blob/main/CHANGELOG.md
+ReleaseNotes: |-
+    See the changelog.
+Moniker: kodinn
+Tags:
+  - ai
+  - agent
+  - cli
+  - coding
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

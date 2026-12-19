@@ -1,0 +1,13 @@
+PackageIdentifier: DigitalSolutions.KodinnAgent
+PackageVersion: 0.9.10
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: KodinnCli-0.9.10-win-x64\KodinnCli.exe
+    PortableCommandAlias: kodinn
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://www.digitalsolutions.it/downloads/kodinncli/0.9.10/KodinnCli-0.9.10-win-x64.zip
+    InstallerSha256: 601913E6C2D35B201449146DF27D4D79FDC0421632DB0722BCFCE61943229EB6
+ManifestType: installer
+ManifestVersion: 1.6.0
