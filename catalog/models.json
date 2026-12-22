@@ -1526,7 +1526,7 @@
       "source": "baseline",
       "provider": "cohere",
       "id": "command-r-plus-08-2024",
-      "name": "Command R+ (08-2024)",
+      "name": "Command R\u002B (08-2024)",
       "intelligenceRank": 27,
       "speedRank": 11,
       "size": "Medium",
@@ -2202,9 +2202,11 @@
       "source": "live"
     },
     {
-      "provider": "airforce",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "provider": "bazaarlink",
+      "id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning Free",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2213,447 +2215,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 2,
-      "speedRank": 2,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 3,
-      "speedRank": 3,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 4,
-      "speedRank": 4,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 5,
-      "speedRank": 5,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 6,
-      "speedRank": 6,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 7,
-      "speedRank": 7,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 8,
-      "speedRank": 8,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 9,
-      "speedRank": 9,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 10,
-      "speedRank": 10,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 11,
-      "speedRank": 11,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 12,
-      "speedRank": 12,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 13,
-      "speedRank": 13,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 14,
-      "speedRank": 14,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 15,
-      "speedRank": 15,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 16,
-      "speedRank": 16,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 17,
-      "speedRank": 17,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 18,
-      "speedRank": 18,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 19,
-      "speedRank": 19,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 20,
-      "speedRank": 20,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 21,
-      "speedRank": 21,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 22,
-      "speedRank": 22,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "airforce",
-      "intelligenceRank": 23,
-      "speedRank": 23,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2663,8 +2225,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "glyph-cluster",
+      "name": "Glyph Cluster",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2673,7 +2237,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 256000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2683,8 +2247,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "beam-contributor",
+      "name": "Beam Contributor",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2693,7 +2259,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2703,8 +2269,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "qwen/qwen3.7-flash:free",
+      "name": "Qwen3.7 Flash (free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2713,7 +2281,29 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": false,
+      "video": true,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "bazaarlink",
+      "id": "deepseek/deepseek-flash-free:free",
+      "name": "DeepSeek Flash Free (free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2723,8 +2313,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "nvidia/nemotron-3.5-lightning-free:free",
+      "name": "Nemotron 3.5 Lightning Free (free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2733,7 +2325,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2743,8 +2335,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "stealth/glyph-cluster:free",
+      "name": "Glyph Cluster (free)",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2753,7 +2347,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 256000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2763,8 +2357,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "reflection/beam-contributor:free",
+      "name": "Beam Contributor (free)",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2773,7 +2369,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2783,88 +2379,10 @@
     },
     {
       "provider": "bazaarlink",
-      "intelligenceRank": 7,
-      "speedRank": 7,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "bazaarlink",
-      "intelligenceRank": 8,
-      "speedRank": 8,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "bazaarlink",
-      "intelligenceRank": 9,
-      "speedRank": 9,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "bazaarlink",
-      "intelligenceRank": 10,
-      "speedRank": 10,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "bazaarlink",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "id": "auto:free",
+      "name": "Auto Router (free)",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2883,8 +2401,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "free/claude-haiku-5-5",
+      "name": "free/claude-haiku-5-5",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2893,7 +2413,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2903,8 +2423,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "free/claude-opus-4-5",
+      "name": "free/claude-opus-4-5",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2913,7 +2435,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 200000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2923,8 +2445,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "free/deepseek-v4.1-flash-1214",
+      "name": "free/deepseek-v4.1-flash-1214",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2933,7 +2457,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2943,8 +2467,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "free/deepseek-v4.1-flash-1214-abl",
+      "name": "free/deepseek-v4.1-flash-1214-abl",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2953,7 +2479,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2963,8 +2489,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "free/glm-5",
+      "name": "free/glm-5",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2973,7 +2501,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 202752,
       "vision": false,
       "tools": false,
       "video": false,
@@ -2983,8 +2511,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "free/glm-5.1",
+      "name": "free/glm-5.1",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -2993,7 +2523,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 202752,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3003,8 +2533,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "free/glm-5.2",
+      "name": "free/glm-5.2",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3013,7 +2545,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3023,8 +2555,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "free/glm-5.3",
+      "name": "free/glm-5.3",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3033,7 +2567,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3043,8 +2577,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "free/glm-5.3-abl",
+      "name": "free/glm-5.3-abl",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3053,7 +2589,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 131072,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3063,8 +2599,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "id": "free/glm-5.4",
+      "name": "free/glm-5.4",
+      "intelligenceRank": 510,
+      "speedRank": 510,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3073,7 +2611,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3083,8 +2621,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "id": "free/gpt-3.5-turbo",
+      "name": "free/gpt-3.5-turbo",
+      "intelligenceRank": 511,
+      "speedRank": 511,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3093,7 +2633,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3103,8 +2643,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 12,
-      "speedRank": 12,
+      "id": "free/gpt-oss-120b",
+      "name": "free/gpt-oss-120b",
+      "intelligenceRank": 512,
+      "speedRank": 512,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3113,7 +2655,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 131072,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3123,8 +2665,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 13,
-      "speedRank": 13,
+      "id": "free/gpt-oss-20b",
+      "name": "free/gpt-oss-20b",
+      "intelligenceRank": 513,
+      "speedRank": 513,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3133,7 +2677,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 131072,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3143,8 +2687,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 14,
-      "speedRank": 14,
+      "id": "free/kimi-k2.5",
+      "name": "free/kimi-k2.5",
+      "intelligenceRank": 514,
+      "speedRank": 514,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3153,7 +2699,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3163,8 +2709,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 15,
-      "speedRank": 15,
+      "id": "free/kimi-k2.6",
+      "name": "free/kimi-k2.6",
+      "intelligenceRank": 515,
+      "speedRank": 515,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3173,7 +2721,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3183,8 +2731,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 16,
-      "speedRank": 16,
+      "id": "free/kimi-k2.7-code",
+      "name": "free/kimi-k2.7-code",
+      "intelligenceRank": 516,
+      "speedRank": 516,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3193,7 +2743,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3203,8 +2753,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 17,
-      "speedRank": 17,
+      "id": "free/kimi-k3",
+      "name": "free/kimi-k3",
+      "intelligenceRank": 517,
+      "speedRank": 517,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3213,7 +2765,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3223,8 +2775,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 18,
-      "speedRank": 18,
+      "id": "free/kimi-k3.1-pro",
+      "name": "free/kimi-k3.1-pro",
+      "intelligenceRank": 518,
+      "speedRank": 518,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3233,7 +2787,29 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "blaze",
+      "id": "free/kimi-k3.1-pro-abl",
+      "name": "free/kimi-k3.1-pro-abl",
+      "intelligenceRank": 519,
+      "speedRank": 519,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 65536,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3243,8 +2819,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 19,
-      "speedRank": 19,
+      "id": "free/minimax-m2.1",
+      "name": "free/minimax-m2.1",
+      "intelligenceRank": 520,
+      "speedRank": 520,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3253,7 +2831,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3263,8 +2841,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 20,
-      "speedRank": 20,
+      "id": "free/minimax-m2.5",
+      "name": "free/minimax-m2.5",
+      "intelligenceRank": 521,
+      "speedRank": 521,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3273,7 +2853,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3283,8 +2863,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 21,
-      "speedRank": 21,
+      "id": "free/minimax-m2.7",
+      "name": "free/minimax-m2.7",
+      "intelligenceRank": 522,
+      "speedRank": 522,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3293,7 +2875,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3303,8 +2885,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 22,
-      "speedRank": 22,
+      "id": "free/minimax-m3",
+      "name": "free/minimax-m3",
+      "intelligenceRank": 523,
+      "speedRank": 523,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3313,7 +2897,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3323,8 +2907,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 23,
-      "speedRank": 23,
+      "id": "free/minimax-m3.1-flash",
+      "name": "free/minimax-m3.1-flash",
+      "intelligenceRank": 524,
+      "speedRank": 524,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3333,7 +2919,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3343,8 +2929,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 24,
-      "speedRank": 24,
+      "id": "free/minimax-m4",
+      "name": "free/minimax-m4",
+      "intelligenceRank": 525,
+      "speedRank": 525,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3353,7 +2941,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3363,8 +2951,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 25,
-      "speedRank": 25,
+      "id": "free/mistral-5-flash-abl",
+      "name": "free/mistral-5-flash-abl",
+      "intelligenceRank": 526,
+      "speedRank": 526,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3373,7 +2963,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3383,8 +2973,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 26,
-      "speedRank": 26,
+      "id": "free/qwen3.5-397b-a17b-abl",
+      "name": "free/qwen3.5-397b-a17b-abl",
+      "intelligenceRank": 527,
+      "speedRank": 527,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3393,7 +2985,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3403,8 +2995,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 27,
-      "speedRank": 27,
+      "id": "free/qwen3.8-27b",
+      "name": "free/qwen3.8-27b",
+      "intelligenceRank": 528,
+      "speedRank": 528,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3413,7 +3007,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3423,8 +3017,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 28,
-      "speedRank": 28,
+      "id": "free/qwen3.8-flash",
+      "name": "free/qwen3.8-flash",
+      "intelligenceRank": 529,
+      "speedRank": 529,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3433,7 +3029,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3443,8 +3039,10 @@
     },
     {
       "provider": "blaze",
-      "intelligenceRank": 29,
-      "speedRank": 29,
+      "id": "free/qwen3.8-max",
+      "name": "free/qwen3.8-max",
+      "intelligenceRank": 530,
+      "speedRank": 530,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3453,27 +3051,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "blaze",
-      "intelligenceRank": 30,
-      "speedRank": 30,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 128000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3483,8 +3061,10 @@
     },
     {
       "provider": "blockrun",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "nvidia/nemotron-3-super-120b",
+      "name": "Nemotron 3.5 Super 120B (Free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3493,7 +3073,51 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 131072,
+      "vision": true,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "blockrun",
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "name": "Nemotron 3 Nano Omni (Free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": true,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "blockrun",
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "Nemotron 3.5 Lightning (Free)",
+      "intelligenceRank": 503,
+      "speedRank": 503,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3503,8 +3127,10 @@
     },
     {
       "provider": "blockrun",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "nvidia/nemotron-3-ultra-550b",
+      "name": "Nemotron 3 Ultra 550B (Free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3513,7 +3139,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3523,8 +3149,10 @@
     },
     {
       "provider": "blockrun",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "poolside/laguna-xs-2.1",
+      "name": "Poolside Laguna XS 2.1 (Free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3533,9 +3161,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 131072,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -3543,8 +3171,10 @@
     },
     {
       "provider": "blockrun",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "nvidia/nemotron-3.5-bolt",
+      "name": "Nemotron 3.5 Bolt (Free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3553,18 +3183,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 131072,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "blockrun",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "provider": "electronhub",
+      "id": "gpt-5.6-luna:free",
+      "name": "OpenAI: GPT-5.6 Luna (free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3573,47 +3205,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "blockrun",
-      "intelligenceRank": 6,
-      "speedRank": 6,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "blockrun",
-      "intelligenceRank": 7,
-      "speedRank": 7,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3623,8 +3215,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "gpt-6-luna:free",
+      "name": "OpenAI: GPT-6 Luna (free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3633,7 +3227,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3643,8 +3237,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "gpt-oss-20b:free",
+      "name": "OpenAI: GPT OSS 20B (free)",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3653,7 +3249,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3663,8 +3259,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "gpt-oss-120b:free",
+      "name": "OpenAI: GPT OSS 120B (free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3673,7 +3271,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3683,8 +3281,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "gemini-3-flash-preview:free",
+      "name": "Google: Gemini 3 Flash Preview (free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3693,7 +3293,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3703,8 +3303,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "gemini-3.5-flash-lite:free",
+      "name": "Google: Gemini 3.5 Flash Lite (free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3713,7 +3315,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3723,8 +3325,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "gemma-3-27b-it:free",
+      "name": "Google: Gemma 3 27B (free)",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3733,7 +3337,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 32000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3743,8 +3347,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B (free)",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3753,7 +3359,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3763,8 +3369,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3773,7 +3381,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3783,8 +3391,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "deepseek-v3.2:free",
+      "name": "DeepSeek: DeepSeek V3.2 (free)",
+      "intelligenceRank": 510,
+      "speedRank": 510,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3793,7 +3403,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3803,8 +3413,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "id": "deepseek-v4-flash:free",
+      "name": "DeepSeek: DeepSeek V4 Flash (free)",
+      "intelligenceRank": 511,
+      "speedRank": 511,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3813,7 +3425,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3823,8 +3435,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "id": "deepseek-v4.1-flash:free",
+      "name": "DeepSeek: DeepSeek V4.1 Flash (free)",
+      "intelligenceRank": 512,
+      "speedRank": 512,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3833,7 +3447,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3843,8 +3457,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 12,
-      "speedRank": 12,
+      "id": "deepseek-v4.1-flash-1017:free",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (free)",
+      "intelligenceRank": 513,
+      "speedRank": 513,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3853,7 +3469,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3863,8 +3479,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 13,
-      "speedRank": 13,
+      "id": "ministral-14b-2512:free",
+      "name": "Mistral: Ministral 14B 2512 (free)",
+      "intelligenceRank": 514,
+      "speedRank": 514,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3873,7 +3491,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3883,8 +3501,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 14,
-      "speedRank": 14,
+      "id": "ministral-3b-2512:free",
+      "name": "Mistral: Ministral 3B 2512 (free)",
+      "intelligenceRank": 515,
+      "speedRank": 515,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3893,7 +3513,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3903,8 +3523,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 15,
-      "speedRank": 15,
+      "id": "ministral-3-8b-instruct:free",
+      "name": "Mistral: Ministral 3 8B Instruct (free)",
+      "intelligenceRank": 516,
+      "speedRank": 516,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3913,7 +3535,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3923,8 +3545,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 16,
-      "speedRank": 16,
+      "id": "minimax-m2.5:free",
+      "name": "MiniMax: MiniMax M2.5 (free)",
+      "intelligenceRank": 517,
+      "speedRank": 517,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3933,7 +3557,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3943,8 +3567,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 17,
-      "speedRank": 17,
+      "id": "minimax-m2.7:free",
+      "name": "MiniMax: MiniMax M2.7 (free)",
+      "intelligenceRank": 518,
+      "speedRank": 518,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3953,7 +3579,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3963,8 +3589,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 18,
-      "speedRank": 18,
+      "id": "minimax-m3.1-flash:free",
+      "name": "MiniMax: MiniMax M3.1 Flash (free)",
+      "intelligenceRank": 519,
+      "speedRank": 519,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3973,7 +3601,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -3983,8 +3611,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 19,
-      "speedRank": 19,
+      "id": "qwen3-30b-a3b-instruct-2507:free",
+      "name": "Alibaba: Qwen3 30B A3B Instruct 2507 (free)",
+      "intelligenceRank": 520,
+      "speedRank": 520,
       "size": null,
       "limits": {
         "rpm": null,
@@ -3993,7 +3623,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 32000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4003,8 +3633,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 20,
-      "speedRank": 20,
+      "id": "qwen3-coder-30-a3b-instruct:free",
+      "name": "Alibaba: Qwen3 Coder 30B A3B Instruct (free)",
+      "intelligenceRank": 521,
+      "speedRank": 521,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4013,7 +3645,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4023,8 +3655,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 21,
-      "speedRank": 21,
+      "id": "qwen3.8-27b:free",
+      "name": "Alibaba: Qwen3.8 27B (Free)",
+      "intelligenceRank": 522,
+      "speedRank": 522,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4033,7 +3667,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4043,8 +3677,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 22,
-      "speedRank": 22,
+      "id": "hermes-4-70b:free",
+      "name": "NousResearch: Hermes 4 70B (free)",
+      "intelligenceRank": 523,
+      "speedRank": 523,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4053,7 +3689,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 32000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4063,8 +3699,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 23,
-      "speedRank": 23,
+      "id": "glm-4.7:free",
+      "name": "ZhipuAI: GLM 4.7 (free)",
+      "intelligenceRank": 524,
+      "speedRank": 524,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4073,7 +3711,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4083,8 +3721,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 24,
-      "speedRank": 24,
+      "id": "glm-4.7-flash:free",
+      "name": "ZhipuAI: GLM 4.7 Flash (free)",
+      "intelligenceRank": 525,
+      "speedRank": 525,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4093,7 +3733,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4103,8 +3743,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 25,
-      "speedRank": 25,
+      "id": "glm-5.2:free",
+      "name": "ZhipuAI: GLM 5.2 (free)",
+      "intelligenceRank": 526,
+      "speedRank": 526,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4113,7 +3755,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4123,8 +3765,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 26,
-      "speedRank": 26,
+      "id": "glm-5.3-flash:free",
+      "name": "ZhipuAI: GLM 5.3 Flash (free)",
+      "intelligenceRank": 527,
+      "speedRank": 527,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4133,7 +3777,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4143,8 +3787,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 27,
-      "speedRank": 27,
+      "id": "mimo-v2.6-flash:free",
+      "name": "Xiaomi: MiMo V2.6 Flash (free)",
+      "intelligenceRank": 528,
+      "speedRank": 528,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4153,7 +3799,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4163,8 +3809,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 28,
-      "speedRank": 28,
+      "id": "deepseek-v4-flash-0731:free",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731 (free)",
+      "intelligenceRank": 529,
+      "speedRank": 529,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4173,7 +3821,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 64000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4183,8 +3831,10 @@
     },
     {
       "provider": "electronhub",
-      "intelligenceRank": 29,
-      "speedRank": 29,
+      "id": "deepseek-v4.1-flash:dev",
+      "name": "DeepSeek: DeepSeek V4.1 Flash (DevPass)",
+      "intelligenceRank": 530,
+      "speedRank": 530,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4193,27 +3843,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "electronhub",
-      "intelligenceRank": 30,
-      "speedRank": 30,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 524288,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4223,8 +3853,10 @@
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "glm-4-6v-flash:free",
+      "name": "GLM-4.6V-Flash (Free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4233,18 +3865,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
+      "contextWindow": 128000,
+      "vision": true,
       "tools": false,
-      "video": false,
+      "video": true,
       "reasoning": false,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "glm-4-7-flash:free",
+      "name": "GLM-4.7-Flash (Free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4253,18 +3887,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 200000,
       "vision": false,
       "tools": false,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "laguna-xs-2-1:free",
+      "name": "Laguna XS 2.1 (Free)",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4273,18 +3909,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "lfm-3-1-7b:free",
+      "name": "LFM3 1.7B (Free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4293,18 +3931,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "nemotron-3-5-lightning:free",
+      "name": "Nemotron 3.5 Lightning (Free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4313,18 +3953,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "nemotron-3-5-super-vl:free",
+      "name": "Nemotron 3.5 Super VL (Free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4333,18 +3975,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
+      "contextWindow": 1000000,
+      "vision": true,
       "tools": false,
-      "video": false,
-      "reasoning": false,
+      "video": true,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "Nemotron 3 Nano Omni 30B A3B Reasoning (Free)",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4353,18 +3997,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
+      "contextWindow": 256000,
+      "vision": true,
       "tools": false,
-      "video": false,
-      "reasoning": false,
+      "video": true,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "nemotron-3-ultra-550b-a55b:free",
+      "name": "Nemotron 3 Ultra 550B A55B (Free)",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4373,18 +4019,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "kenari",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "solar-mini-4-5:free",
+      "name": "Solar Mini 4.5 (Free)",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4393,18 +4041,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 524288,
       "vision": false,
       "tools": false,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "kenari",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "provider": "kiosapi",
+      "id": "zai/glm-4.7-flash",
+      "name": "zai/glm-4.7-flash",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4415,16 +4065,18 @@
       "monthlyTokenBudget": null,
       "contextWindow": null,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "kenari",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "provider": "kiosapi",
+      "id": "google/gemma-4-26b",
+      "name": "google/gemma-4-26b",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4434,88 +4086,8 @@
       },
       "monthlyTokenBudget": null,
       "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "kenari",
-      "intelligenceRank": 12,
-      "speedRank": 12,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "kenari",
-      "intelligenceRank": 13,
-      "speedRank": 13,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "kenari",
-      "intelligenceRank": 14,
-      "speedRank": 14,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "kenari",
-      "intelligenceRank": 15,
-      "speedRank": 15,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -4523,48 +4095,10 @@
     },
     {
       "provider": "kiosapi",
-      "intelligenceRank": 1,
-      "speedRank": 1,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "kiosapi",
-      "intelligenceRank": 2,
-      "speedRank": 2,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "kiosapi",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "aisingapore/sea-lion-27b",
+      "name": "aisingapore/sea-lion-27b",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4583,8 +4117,296 @@
     },
     {
       "provider": "llmtr",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra 550B A55B",
+      "intelligenceRank": 501,
+      "speedRank": 501,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "openai/gpt-oss-safeguard-20b",
+      "name": "GPT-OSS Safeguard 20B",
+      "intelligenceRank": 502,
+      "speedRank": 502,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131072,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "qwen/qwen3.8-27b-free",
+      "name": "Qwen3.8 27B",
+      "intelligenceRank": 503,
+      "speedRank": 503,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131042,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "thinkingmachines/inkling-2-mini-free",
+      "name": "Inkling 2 Mini (\u00DCcretsiz)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 65536,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "nvidia/nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3.5 Super VL (\u00DCcretsiz)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "liquid/lfm3-1.7b-free",
+      "name": "LFM3-1.7B (\u00DCcretsiz)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 128000,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "evren/gemma-4-31b",
+      "name": "Gemma 4 31B",
+      "intelligenceRank": 507,
+      "speedRank": 507,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": true,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "evren/qwen3.8-flash-next",
+      "name": "Qwen3.8 Flash Next",
+      "intelligenceRank": 508,
+      "speedRank": 508,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": true,
+      "tools": false,
+      "video": true,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "evren/glm-5.3-fp8",
+      "name": "GLM-5.3",
+      "intelligenceRank": 509,
+      "speedRank": 509,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 512000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "evren/qwen3-vl-30b",
+      "name": "Qwen3 VL 30B",
+      "intelligenceRank": 510,
+      "speedRank": 510,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": true,
+      "tools": false,
+      "video": true,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "evren/deepseek-v4.1-flash-tr",
+      "name": "DeepSeek V4.1 Flash",
+      "intelligenceRank": 511,
+      "speedRank": 511,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "parallel/parallel-free",
+      "name": "Parallel (\u00DCcretsiz)",
+      "intelligenceRank": 512,
+      "speedRank": 512,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 20000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "parallel/parallel",
+      "name": "Parallel",
+      "intelligenceRank": 513,
+      "speedRank": 513,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 20000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "llmtr",
+      "id": "parallel/search-free",
+      "name": "Parallel Search (\u00DCcretsiz)",
+      "intelligenceRank": 514,
+      "speedRank": 514,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4603,8 +4425,10 @@
     },
     {
       "provider": "llmtr",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "prime-intellect/intellect-4-free",
+      "name": "INTELLECT-4 (\u00DCcretsiz)",
+      "intelligenceRank": 515,
+      "speedRank": 515,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4613,18 +4437,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "llmtr",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "sybil/north-alpha-1",
+      "name": "North Alpha 1",
+      "intelligenceRank": 516,
+      "speedRank": 516,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4633,8 +4459,140 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": false,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "amazon/nova-micro-v1:free",
+      "name": "Amazon: Nova Micro 1.0 (Free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 128000,
       "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (Free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1024000,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "deepseek/deepseek-v4-flash-0731:free",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731 (Free)",
+      "intelligenceRank": 503,
+      "speedRank": 503,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "deepseek/deepseek-v4.1-flash:free",
+      "name": "DeepSeek: DeepSeek V4.1 Flash (Free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "deepseek/deepseek-v4.1-flash-1214:free",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (Free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "google/gemma-3-4b-it:free",
+      "name": "Google: Gemma 3 4B (Free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131072,
+      "vision": true,
       "tools": false,
       "video": false,
       "reasoning": false,
@@ -4642,9 +4600,11 @@
       "source": "live"
     },
     {
-      "provider": "llmtr",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "provider": "lucidity",
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B (Free)",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4653,18 +4613,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "llmtr",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "provider": "lucidity",
+      "id": "inclusionai/ling-3.0-flash:free",
+      "name": "inclusionAI: Ling 3.0 Flash (Free)",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4673,18 +4635,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "llmtr",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "provider": "lucidity",
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (Free)",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4693,18 +4657,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "llmtr",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "provider": "lucidity",
+      "id": "lucidityai/synth-2.5-pro:free",
+      "name": "LucidityAI: Synth 2.5 Pro Preview (Free)",
+      "intelligenceRank": 510,
+      "speedRank": 510,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4713,207 +4679,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 8,
-      "speedRank": 8,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 9,
-      "speedRank": 9,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 10,
-      "speedRank": 10,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 11,
-      "speedRank": 11,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 12,
-      "speedRank": 12,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 13,
-      "speedRank": 13,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 14,
-      "speedRank": 14,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 15,
-      "speedRank": 15,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 16,
-      "speedRank": 16,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "llmtr",
-      "intelligenceRank": 17,
-      "speedRank": 17,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 30000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4923,8 +4689,10 @@
     },
     {
       "provider": "lucidity",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (Free)",
+      "intelligenceRank": 511,
+      "speedRank": 511,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4933,7 +4701,183 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "mistralai/mistral-5-nano:free",
+      "name": "Mistral: Mistral 5 Nano (Free)",
+      "intelligenceRank": 512,
+      "speedRank": 512,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "mistralai/mistral-nemo:free",
+      "name": "Mistral: Mistral Nemo (Free)",
+      "intelligenceRank": 513,
+      "speedRank": 513,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131072,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "NVIDIA: Nemotron 3 Ultra (Free)",
+      "intelligenceRank": 514,
+      "speedRank": 514,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (Free)",
+      "intelligenceRank": 515,
+      "speedRank": 515,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "NVIDIA: Nemotron 3.5 Super VL (Free)",
+      "intelligenceRank": 516,
+      "speedRank": 516,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (Free)",
+      "intelligenceRank": 517,
+      "speedRank": 517,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "qwen/qwen3.7-flash:free",
+      "name": "Qwen: Qwen3.7 Flash (Free)",
+      "intelligenceRank": 518,
+      "speedRank": 518,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "lucidity",
+      "id": "sao10k/l3-lunaris-8b:free",
+      "name": "Sao10K: Llama 3 8B Lunaris (Free)",
+      "intelligenceRank": 519,
+      "speedRank": 519,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 8192,
       "vision": false,
       "tools": false,
       "video": false,
@@ -4943,8 +4887,10 @@
     },
     {
       "provider": "lucidity",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "thinkingmachines/inkling-2-small:free",
+      "name": "Thinking Machines: Inkling 2 Small (Free)",
+      "intelligenceRank": 520,
+      "speedRank": 520,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4953,18 +4899,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "lucidity",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "xiaomi/mimo-v2.6-flash:free",
+      "name": "Xiaomi: MiMo-V2.6-Flash (Free)",
+      "intelligenceRank": 521,
+      "speedRank": 521,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4973,18 +4921,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "lucidity",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (Free)",
+      "intelligenceRank": 522,
+      "speedRank": 522,
       "size": null,
       "limits": {
         "rpm": null,
@@ -4993,18 +4943,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "lucidity",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "z-ai/glm-5.3-flash:free",
+      "name": "Z.ai: GLM 5.3 Flash (Free)",
+      "intelligenceRank": 523,
+      "speedRank": 523,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5013,18 +4965,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
+      "video": true,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "lucidity",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "provider": "meldport",
+      "id": "gpt-5.6-luna:free",
+      "name": "gpt-5.6-luna:free",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5033,369 +4987,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 272000,
       "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 7,
-      "speedRank": 7,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 8,
-      "speedRank": 8,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 9,
-      "speedRank": 9,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 10,
-      "speedRank": 10,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 11,
-      "speedRank": 11,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 12,
-      "speedRank": 12,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 13,
-      "speedRank": 13,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 14,
-      "speedRank": 14,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 15,
-      "speedRank": 15,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 16,
-      "speedRank": 16,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 17,
-      "speedRank": 17,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 18,
-      "speedRank": 18,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 19,
-      "speedRank": 19,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 20,
-      "speedRank": 20,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 21,
-      "speedRank": 21,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 22,
-      "speedRank": 22,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 23,
-      "speedRank": 23,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "lucidity",
-      "intelligenceRank": 24,
-      "speedRank": 24,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -5403,8 +4997,10 @@
     },
     {
       "provider": "meldport",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "mistral-medium-3.5:free",
+      "name": "mistral-medium-3.5:free",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5413,98 +5009,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "meldport",
-      "intelligenceRank": 2,
-      "speedRank": 2,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "meldport",
-      "intelligenceRank": 3,
-      "speedRank": 3,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "meldport",
-      "intelligenceRank": 4,
-      "speedRank": 4,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "meldport",
-      "intelligenceRank": 5,
-      "speedRank": 5,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "meldport",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "provider": "novai",
+      "id": "glm-4.6v-flash",
+      "name": "glm-4.6v-flash",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5523,8 +5041,10 @@
     },
     {
       "provider": "novai",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "glm-4.7-flash",
+      "name": "glm-4.7-flash",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5543,28 +5063,10 @@
     },
     {
       "provider": "novai",
-      "intelligenceRank": 2,
-      "speedRank": 2,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "novai",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "glm-4.1v-thinking-flash",
+      "name": "glm-4.1v-thinking-flash",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5583,8 +5085,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "big-pickle",
+      "name": "Big Pickle",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5593,7 +5097,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 200000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5603,8 +5107,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "mimo-v2.6-flash-free",
+      "name": "MiMo-V2.6-Flash Free",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5613,7 +5119,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 200000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5623,8 +5129,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash 1214 Free",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5633,7 +5141,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 200000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5643,8 +5151,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "iceman-free",
+      "name": "Iceman Free",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5653,7 +5163,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5663,8 +5173,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3.5 Super VL Free",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5673,7 +5185,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5683,8 +5195,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning Free",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5693,7 +5207,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5703,8 +5217,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "hy4-flash-free",
+      "name": "Hy4 flash Free",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5713,7 +5229,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5723,8 +5239,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5733,7 +5251,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 4194304,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5743,8 +5261,10 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5753,7 +5273,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5763,8 +5283,32 @@
     },
     {
       "provider": "opencode",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "id": "flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "intelligenceRank": 510,
+      "speedRank": 510,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 262144,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "orcarouter",
+      "id": "deepseek/deepseek-v4.1-flash-1214-free",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (Free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5783,88 +5327,10 @@
     },
     {
       "provider": "orcarouter",
-      "intelligenceRank": 1,
-      "speedRank": 1,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "orcarouter",
-      "intelligenceRank": 2,
-      "speedRank": 2,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "orcarouter",
-      "intelligenceRank": 3,
-      "speedRank": 3,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "orcarouter",
-      "intelligenceRank": 4,
-      "speedRank": 4,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "orcarouter",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "z-ai/glm-5.3-flash-free",
+      "name": "Z.ai: GLM 5.3 Flash (Free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5883,8 +5349,10 @@
     },
     {
       "provider": "ovh",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "solaria-3",
+      "name": "solaria-3",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5903,8 +5371,10 @@
     },
     {
       "provider": "ovh",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "Olala-v1.0-mini-7A1B",
+      "name": "Olala-v1.0-mini-7A1B",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5913,7 +5383,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 32768,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5923,8 +5393,10 @@
     },
     {
       "provider": "ovh",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "Olala-v1.0-summarise",
+      "name": "Olala-v1.0-summarise",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5933,7 +5405,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 32768,
       "vision": false,
       "tools": false,
       "video": false,
@@ -5943,8 +5415,10 @@
     },
     {
       "provider": "ovh",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "Olala-v1.0-translate",
+      "name": "Olala-v1.0-translate",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -5953,47 +5427,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "ovh",
-      "intelligenceRank": 5,
-      "speedRank": 5,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "ovh",
-      "intelligenceRank": 6,
-      "speedRank": 6,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 8192,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6003,8 +5437,10 @@
     },
     {
       "provider": "plugsky",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "plugsky-micro",
+      "name": "Plugsky Micro",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6013,18 +5449,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
-      "reasoning": false,
+      "reasoning": true,
       "toolsVerified": null,
       "source": "live"
     },
     {
       "provider": "plugsky",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "plugsky-lite",
+      "name": "Plugsky Lite",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6033,9 +5471,31 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
+      "video": false,
+      "reasoning": true,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "routeway",
+      "id": "gemma-4-26b-a4b-it-chimerax:free",
+      "name": "Gemma 4 26b A4b It Chimerax (Free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 62000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -6043,8 +5503,10 @@
     },
     {
       "provider": "routeway",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "gemma-4-26b-a4b-it-darksoul:free",
+      "name": "Gemma 4 26b A4b It Darksoul (Free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6053,9 +5515,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 62000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -6063,8 +5525,10 @@
     },
     {
       "provider": "routeway",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "gemma-4-26b-a4b-it-luminous:free",
+      "name": "Gemma 4 26b A4b It Luminous (Free)",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6073,9 +5537,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 62000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -6083,8 +5547,10 @@
     },
     {
       "provider": "routeway",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "gemma-4-26b-a4b-it-moonlight:free",
+      "name": "Gemma 4 26b A4b It Moonlight (Free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6093,9 +5559,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 62000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -6103,8 +5569,10 @@
     },
     {
       "provider": "routeway",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "gemma-4-26b-a4b-it-musica:free",
+      "name": "Gemma 4 26b A4b It Musica (Free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6113,9 +5581,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 62000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -6123,8 +5591,10 @@
     },
     {
       "provider": "routeway",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "gemma-4-26b-a4b-it-meromero:free",
+      "name": "Gemma 4 26B A4B IT MeroMero (Free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6133,18 +5603,20 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 62000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
       "source": "live"
     },
     {
-      "provider": "routeway",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "provider": "silvr",
+      "id": "allam-2-7b",
+      "name": "allam-2-7b",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6153,27 +5625,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "routeway",
-      "intelligenceRank": 7,
-      "speedRank": 7,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 4096,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6183,8 +5635,10 @@
     },
     {
       "provider": "silvr",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "flint-latest",
+      "name": "flint-latest",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6193,7 +5647,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6203,8 +5657,10 @@
     },
     {
       "provider": "silvr",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "flint-v1-1",
+      "name": "flint-v1-1",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6213,7 +5669,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6223,8 +5679,10 @@
     },
     {
       "provider": "silvr",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "gemini-4-helium",
+      "name": "gemini-4-helium",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6233,7 +5691,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6243,8 +5701,98 @@
     },
     {
       "provider": "silvr",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "intelligenceRank": 505,
+      "speedRank": 505,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "silvr",
+      "id": "toolcall",
+      "name": "toolcall",
+      "intelligenceRank": 506,
+      "speedRank": 506,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "silvr",
+      "id": "toolcall-fast",
+      "name": "toolcall-fast",
+      "intelligenceRank": 507,
+      "speedRank": 507,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 100000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "cohere-command-a:free",
+      "name": "cohere-command-a:free",
+      "intelligenceRank": 501,
+      "speedRank": 501,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "tunix-pony:free",
+      "name": "tunix-pony:free",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6263,8 +5811,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "swamponyxl:free",
+      "name": "swamponyxl:free",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6283,8 +5833,32 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "gemini-robotics-er-2-preview:free",
+      "name": "gemini-robotics-er-2-preview:free",
+      "intelligenceRank": 504,
+      "speedRank": 504,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131072,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "cyberrealistic-pony:free",
+      "name": "cyberrealistic-pony:free",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6303,8 +5877,142 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "gemini-3.1-flash-lite:free",
+      "name": "gemini-3.1-flash-lite:free",
+      "intelligenceRank": 506,
+      "speedRank": 506,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "nemotron-sea-lion-v4.8-120b-a12b:free",
+      "name": "nemotron-sea-lion-v4.8-120b-a12b:free",
+      "intelligenceRank": 507,
+      "speedRank": 507,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 262144,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "granite-4.0-micro:free",
+      "name": "granite-4.0-micro:free",
+      "intelligenceRank": 508,
+      "speedRank": 508,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "index-nailong-2b:free",
+      "name": "index-nailong-2b:free",
+      "intelligenceRank": 509,
+      "speedRank": 509,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 262144,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "gemma-4-26b:free",
+      "name": "gemma-4-26b:free",
+      "intelligenceRank": 510,
+      "speedRank": 510,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 262144,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "typhoon-v2.5-30b-a3b-instruct:free",
+      "name": "typhoon-v2.5-30b-a3b-instruct:free",
+      "intelligenceRank": 511,
+      "speedRank": 511,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 131072,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "dreamshaper:free",
+      "name": "dreamshaper:free",
+      "intelligenceRank": 512,
+      "speedRank": 512,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6323,8 +6031,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "anything-v5:free",
+      "name": "anything-v5:free",
+      "intelligenceRank": 513,
+      "speedRank": 513,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6343,8 +6053,76 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "gemini-3.6-flash:free",
+      "name": "gemini-3.6-flash:free",
+      "intelligenceRank": 514,
+      "speedRank": 514,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "voyage-4-lite:free",
+      "name": "voyage-4-lite:free",
+      "intelligenceRank": 515,
+      "speedRank": 515,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 32000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "intelligenceRank": 516,
+      "speedRank": 516,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 256000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "ntr-mix-il-noob-xl:free",
+      "name": "ntr-mix-il-noob-xl:free",
+      "intelligenceRank": 517,
+      "speedRank": 517,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6363,8 +6141,142 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "gpt-6:free",
+      "name": "gpt-6:free",
+      "intelligenceRank": 518,
+      "speedRank": 518,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1100000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "gpt-4.1:free",
+      "name": "gpt-4.1:free",
+      "intelligenceRank": 519,
+      "speedRank": 519,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "voyage-code-4:free",
+      "name": "voyage-code-4:free",
+      "intelligenceRank": 520,
+      "speedRank": 520,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 32000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "gemini-2.5-flash:free",
+      "name": "gemini-2.5-flash:free",
+      "intelligenceRank": 521,
+      "speedRank": 521,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 1000000,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "nemotron-3.5-bolt-e4b:free",
+      "name": "nemotron-3.5-bolt-e4b:free",
+      "intelligenceRank": 522,
+      "speedRank": 522,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 65536,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "plamo-3.1-prime:free",
+      "name": "plamo-3.1-prime:free",
+      "intelligenceRank": 523,
+      "speedRank": 523,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": 262144,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "unorouter",
+      "id": "wai-cute-pony:free",
+      "name": "wai-cute-pony:free",
+      "intelligenceRank": 524,
+      "speedRank": 524,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6383,8 +6295,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "nova-furry-pony:free",
+      "name": "nova-furry-pony:free",
+      "intelligenceRank": 525,
+      "speedRank": 525,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6403,8 +6317,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "riva-translate-4b-instruct-v2:free",
+      "name": "riva-translate-4b-instruct-v2:free",
+      "intelligenceRank": 526,
+      "speedRank": 526,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6413,7 +6329,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 8192,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6423,8 +6339,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "index-nailong-9b:free",
+      "name": "index-nailong-9b:free",
+      "intelligenceRank": 527,
+      "speedRank": 527,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6433,7 +6351,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6443,8 +6361,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "id": "gpt-4.1-mini:free",
+      "name": "gpt-4.1-mini:free",
+      "intelligenceRank": 528,
+      "speedRank": 528,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6453,7 +6373,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6463,8 +6383,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "id": "claude-haiku-5-5:free",
+      "name": "claude-haiku-5-5:free",
+      "intelligenceRank": 529,
+      "speedRank": 529,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6473,7 +6395,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 20000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6483,8 +6405,10 @@
     },
     {
       "provider": "unorouter",
-      "intelligenceRank": 12,
-      "speedRank": 12,
+      "id": "voyage-multilingual-2:free",
+      "name": "voyage-multilingual-2:free",
+      "intelligenceRank": 530,
+      "speedRank": 530,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6493,7 +6417,7 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 32000,
       "vision": false,
       "tools": false,
       "video": false,
@@ -6502,349 +6426,11 @@
       "source": "live"
     },
     {
-      "provider": "unorouter",
-      "intelligenceRank": 13,
-      "speedRank": 13,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 14,
-      "speedRank": 14,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 15,
-      "speedRank": 15,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 16,
-      "speedRank": 16,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 17,
-      "speedRank": 17,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 18,
-      "speedRank": 18,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 19,
-      "speedRank": 19,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 20,
-      "speedRank": 20,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 21,
-      "speedRank": 21,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 22,
-      "speedRank": 22,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 23,
-      "speedRank": 23,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 24,
-      "speedRank": 24,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 25,
-      "speedRank": 25,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 26,
-      "speedRank": 26,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 27,
-      "speedRank": 27,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 28,
-      "speedRank": 28,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 29,
-      "speedRank": 29,
-      "size": null,
-      "limits": {
-        "rpm": null,
-        "rpd": null,
-        "tpm": null,
-        "tpd": null
-      },
-      "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
-      "video": false,
-      "reasoning": false,
-      "toolsVerified": null,
-      "source": "live"
-    },
-    {
-      "provider": "unorouter",
-      "intelligenceRank": 30,
-      "speedRank": 30,
+      "provider": "waterfall",
+      "id": "gemma-4-31b-free",
+      "name": "gemma-4-31b-free",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6863,8 +6449,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "gemma-4-26b-free",
+      "name": "gemma-4-26b-free",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6883,8 +6471,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "gemma-4-26b-a4b-it-free",
+      "name": "gemma-4-26b-a4b-it-free",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6903,8 +6493,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "gemma-4-31b-it-free",
+      "name": "gemma-4-31b-it-free",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6923,8 +6515,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "nemotron-3-nano-omni-30b-a3b-reasoning-free",
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning-free",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6943,8 +6537,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "nemotron-3-ultra-550b-a55b-free",
+      "name": "nemotron-3-ultra-550b-a55b-free",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6963,8 +6559,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "nemotron-3.5-lightning-free",
+      "name": "nemotron-3.5-lightning-free",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -6983,8 +6581,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "flint-v1.1-free",
+      "name": "flint-v1.1-free",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7003,8 +6603,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "glm-5.3-free",
+      "name": "glm-5.3-free",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7023,8 +6625,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "intellect-4-free",
+      "name": "intellect-4-free",
+      "intelligenceRank": 510,
+      "speedRank": 510,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7043,8 +6647,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "id": "lfm-3-1.7b-free",
+      "name": "lfm-3-1.7b-free",
+      "intelligenceRank": 511,
+      "speedRank": 511,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7063,8 +6669,10 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "id": "nemotron-3.5-super-vl-free",
+      "name": "nemotron-3.5-super-vl-free",
+      "intelligenceRank": 512,
+      "speedRank": 512,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7083,8 +6691,32 @@
     },
     {
       "provider": "waterfall",
-      "intelligenceRank": 12,
-      "speedRank": 12,
+      "id": "toolcall-fast-free",
+      "name": "toolcall-fast-free",
+      "intelligenceRank": 513,
+      "speedRank": 513,
+      "size": null,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "monthlyTokenBudget": null,
+      "contextWindow": null,
+      "vision": false,
+      "tools": false,
+      "video": false,
+      "reasoning": false,
+      "toolsVerified": null,
+      "source": "live"
+    },
+    {
+      "provider": "waterfall",
+      "id": "toolcall-free",
+      "name": "toolcall-free",
+      "intelligenceRank": 514,
+      "speedRank": 514,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7103,8 +6735,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 1,
-      "speedRank": 1,
+      "id": "qwen/qwen3.8-omni-flash:free",
+      "name": "Qwen3.8 Omni Flash (Free)",
+      "intelligenceRank": 501,
+      "speedRank": 501,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7113,9 +6747,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7123,8 +6757,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 2,
-      "speedRank": 2,
+      "id": "qwen/qwen3.8-max:free",
+      "name": "Qwen3.8 Max (Free)",
+      "intelligenceRank": 502,
+      "speedRank": 502,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7133,9 +6769,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7143,8 +6779,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 3,
-      "speedRank": 3,
+      "id": "qwen/qwen3.8-max-preview:free",
+      "name": "Qwen3.8 Max Preview (Free)",
+      "intelligenceRank": 503,
+      "speedRank": 503,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7153,9 +6791,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7163,8 +6801,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 4,
-      "speedRank": 4,
+      "id": "qwen/qwen3.7-max:free",
+      "name": "Qwen3.7 Max (Free)",
+      "intelligenceRank": 504,
+      "speedRank": 504,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7173,9 +6813,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1000000,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7183,8 +6823,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 5,
-      "speedRank": 5,
+      "id": "qwen/qwen3.7-plus:free",
+      "name": "Qwen3.7 Plus (Free)",
+      "intelligenceRank": 505,
+      "speedRank": 505,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7193,9 +6835,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7203,8 +6845,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 6,
-      "speedRank": 6,
+      "id": "qwen/qwen3.7-flash:free",
+      "name": "Qwen3.7 Flash (Free)",
+      "intelligenceRank": 506,
+      "speedRank": 506,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7213,9 +6857,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7223,8 +6867,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 7,
-      "speedRank": 7,
+      "id": "qwen/qwen3.6-plus:free",
+      "name": "Qwen3.6 Plus (Free)",
+      "intelligenceRank": 507,
+      "speedRank": 507,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7233,9 +6879,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7243,8 +6889,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 8,
-      "speedRank": 8,
+      "id": "qwen/qwen3.6-max-preview:free",
+      "name": "Qwen3.6 Max Preview (Free)",
+      "intelligenceRank": 508,
+      "speedRank": 508,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7253,9 +6901,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7263,8 +6911,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 9,
-      "speedRank": 9,
+      "id": "qwen/qwen3.6-27b:free",
+      "name": "Qwen3.6 27B (Free)",
+      "intelligenceRank": 509,
+      "speedRank": 509,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7273,9 +6923,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7283,8 +6933,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 10,
-      "speedRank": 10,
+      "id": "qwen/qwen3.5-plus:free",
+      "name": "Qwen3.5 Plus (Free)",
+      "intelligenceRank": 510,
+      "speedRank": 510,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7293,9 +6945,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7303,8 +6955,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 11,
-      "speedRank": 11,
+      "id": "qwen/qwen3.5-omni-plus:free",
+      "name": "Qwen3.5 Omni Plus (Free)",
+      "intelligenceRank": 511,
+      "speedRank": 511,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7313,9 +6967,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7323,8 +6977,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 12,
-      "speedRank": 12,
+      "id": "qwen/qwen3.6-35b-a3b:free",
+      "name": "Qwen3.6 35B A3B (Free)",
+      "intelligenceRank": 512,
+      "speedRank": 512,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7333,9 +6989,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7343,8 +6999,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 13,
-      "speedRank": 13,
+      "id": "qwen/qwen3.5-flash:free",
+      "name": "Qwen3.5 Flash (Free)",
+      "intelligenceRank": 513,
+      "speedRank": 513,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7353,9 +7011,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1000000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7363,8 +7021,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 14,
-      "speedRank": 14,
+      "id": "qwen/qwen3.5-397b-a17b:free",
+      "name": "Qwen3.5 397B A17B (Free)",
+      "intelligenceRank": 514,
+      "speedRank": 514,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7373,9 +7033,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7383,8 +7043,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 15,
-      "speedRank": 15,
+      "id": "qwen/qwen3.5-omni-flash:free",
+      "name": "Qwen3.5 Omni Flash (Free)",
+      "intelligenceRank": 515,
+      "speedRank": 515,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7393,9 +7055,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7403,8 +7065,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 16,
-      "speedRank": 16,
+      "id": "qwen/qwen3-max:free",
+      "name": "Qwen3 Max (Free)",
+      "intelligenceRank": 516,
+      "speedRank": 516,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7413,9 +7077,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7423,8 +7087,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 17,
-      "speedRank": 17,
+      "id": "qwen/qwen-plus-2025-07-28:free",
+      "name": "Qwen Plus 0728 (Free)",
+      "intelligenceRank": 517,
+      "speedRank": 517,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7433,9 +7099,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 131072,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7443,8 +7109,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 18,
-      "speedRank": 18,
+      "id": "qwen/qwen3-coder-plus:free",
+      "name": "Qwen3 Coder Plus (Free)",
+      "intelligenceRank": 518,
+      "speedRank": 518,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7453,9 +7121,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7463,8 +7131,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 19,
-      "speedRank": 19,
+      "id": "qwen/qwen3-vl-plus:free",
+      "name": "Qwen3 VL Plus (Free)",
+      "intelligenceRank": 519,
+      "speedRank": 519,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7473,9 +7143,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7483,8 +7153,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 20,
-      "speedRank": 20,
+      "id": "qwen/qwen3-omni-flash:free",
+      "name": "Qwen3 Omni Flash (Free)",
+      "intelligenceRank": 520,
+      "speedRank": 520,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7493,9 +7165,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7503,8 +7175,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 21,
-      "speedRank": 21,
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Muse Ember 1.1 (Free)",
+      "intelligenceRank": 521,
+      "speedRank": 521,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7513,9 +7187,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 1048576,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7523,8 +7197,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 22,
-      "speedRank": 22,
+      "id": "stealth/glyph-cluster:free",
+      "name": "Glyph Cluster (Free)",
+      "intelligenceRank": 522,
+      "speedRank": 522,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7533,9 +7209,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 256000,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7543,8 +7219,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 23,
-      "speedRank": 23,
+      "id": "stealth/iceman:free",
+      "name": "Iceman Contributor (Free)",
+      "intelligenceRank": 523,
+      "speedRank": 523,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7553,9 +7231,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7563,8 +7241,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 24,
-      "speedRank": 24,
+      "id": "reflection/beam-contributor:free",
+      "name": "Beam 1.0 Contributor (Free)",
+      "intelligenceRank": 524,
+      "speedRank": 524,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7573,9 +7253,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7583,8 +7263,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 25,
-      "speedRank": 25,
+      "id": "recursive/flint-v1.1:free",
+      "name": "Flint 1.1 (Free)",
+      "intelligenceRank": 525,
+      "speedRank": 525,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7593,9 +7275,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 262144,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7603,8 +7285,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 26,
-      "speedRank": 26,
+      "id": "subquadratic/subq-savant-1.4:free",
+      "name": "SubQ Savant 1.4 (Free)",
+      "intelligenceRank": 526,
+      "speedRank": 526,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7613,9 +7297,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 4194304,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7623,8 +7307,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 27,
-      "speedRank": 27,
+      "id": "sensenova/sensenova-6.8-flash-lite",
+      "name": "SenseNova 6.8 Flash-Lite",
+      "intelligenceRank": 527,
+      "speedRank": 527,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7633,9 +7319,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 262144,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7643,8 +7329,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 28,
-      "speedRank": 28,
+      "id": "cohere/command-a-plus",
+      "name": "Command A\u002B",
+      "intelligenceRank": 528,
+      "speedRank": 528,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7653,9 +7341,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
-      "vision": false,
-      "tools": false,
+      "contextWindow": 436000,
+      "vision": true,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7663,8 +7351,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 29,
-      "speedRank": 29,
+      "id": "cohere/north-mini-code",
+      "name": "North Mini Code",
+      "intelligenceRank": 529,
+      "speedRank": 529,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7673,9 +7363,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 256000,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
@@ -7683,8 +7373,10 @@
     },
     {
       "provider": "xkiro",
-      "intelligenceRank": 30,
-      "speedRank": 30,
+      "id": "cohere/command-a-reasoning",
+      "name": "Command A Reasoning",
+      "intelligenceRank": 530,
+      "speedRank": 530,
       "size": null,
       "limits": {
         "rpm": null,
@@ -7693,9 +7385,9 @@
         "tpd": null
       },
       "monthlyTokenBudget": null,
-      "contextWindow": null,
+      "contextWindow": 288768,
       "vision": false,
-      "tools": false,
+      "tools": true,
       "video": false,
       "reasoning": false,
       "toolsVerified": null,
