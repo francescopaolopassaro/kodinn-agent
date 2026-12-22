@@ -4,10 +4,10 @@
   "updated": "2026-12-22",
   "files": {
     "providers.json": {
-      "sha256": "5efc216715d12464aa6253d827dfb0bd144ab30593777585ee2354537e6d989c"
+      "sha256": "f21ccf3513a08ecb9986ae7ef75dd6edc6c3d03a93d53cb13caaa18af6df72c4"
     },
     "models.json": {
-      "sha256": "d7af7f3093ec2aef30c7fb2af6d1e67eb66b8c3dca45bf740c3fac4a06015e65"
+      "sha256": "6ad8852e9a1a950573651f4cfbd86155e0be81c1ad7464fe693e525ed673f28c"
     }
   },
   "counts": {

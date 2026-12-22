@@ -5,3 +5,5 @@
 *.cmd text eol=crlf
 *.png binary
 *.gif binary
+
+catalog/*.json text eol=lf
